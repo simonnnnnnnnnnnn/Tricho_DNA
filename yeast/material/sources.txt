@@ -1,0 +1,8 @@
+first whole genome:
+https://www.ebi.ac.uk/ena/browser/view/SRR21747980
+
+second whole genome:
+https://www.ebi.ac.uk/ena/browser/view/SRR21747981
+
+download scripts also from there
+

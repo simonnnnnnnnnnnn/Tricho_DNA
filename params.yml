@@ -1,0 +1,12 @@
+experiment: yeast
+infile: yeast/material/files2.csv
+match_bam_vcf: scripts/match_bam_vcf.py
+match_vcf_fragment: scripts/match_vcf_fragments.py
+gff: /home/ubuntu/project/rna/yeast/material/Saccharomyces_cerevisiae.R64-1-1.59.gff3
+fasta: /home/ubuntu/project/rna/yeast/material/Saccharomyces_cerevisiae.R64-1-1.dna.toplevel.fa
+fastatest: /home/ubuntu/project/dna/yeast/results/SRR21747980_1_val_1/SRR21747980_1_val_1_contigs.fasta
+gfftest: /home/ubuntu/project/dna/yeast/results/liftoff/lifted.gff3
+genome: yeast
+species: yeast
+gff_format_script: yeast/material/bcftools/misc/gff2gff.py
+vis_haplo: scripts/vis_haplo.py
